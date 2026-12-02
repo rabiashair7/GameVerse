@@ -20,7 +20,7 @@ export class CategoryComponent implements OnInit {
   constructor(
     private route: ActivatedRoute,
     private gameService: GameService
-  ) {}
+  ) {} 
 
   ngOnInit(): void {
     this.route.params.subscribe(params => {
