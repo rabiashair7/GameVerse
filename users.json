@@ -415,15 +415,7 @@
         "4c2b",
         "4a66"
       ],
-      "cart": [
-        {
-          "gameId": "d3a4",
-          "title": "Elden Ring",
-          "price": 78,
-          "image": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
-          "qty": 1
-        }
-      ]
+      "cart": []
     },
     {
       "id": "2",
